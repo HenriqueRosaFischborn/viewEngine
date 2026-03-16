@@ -1,0 +1,91 @@
+//- arquivo: index.pug
+extends layout
+
+block content
+  style.
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f0e6ff;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    header {
+      background: #9c27b0;
+      color: white;
+      padding: 40px 20px;
+      border-bottom-left-radius: 30px;
+      border-bottom-right-radius: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3em;
+      margin: 0;
+    }
+
+    main {
+      padding: 40px 20px;
+    }
+
+    main p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+
+    .movies {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .movie-card {
+      background: #e1bee7;
+      padding: 20px;
+      border-radius: 20px;
+      width: 200px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .movie-card:hover {
+      transform: scale(1.05);
+    }
+
+    .movie-card h3 {
+      margin-top: 0;
+      color: #7b1fa2;
+    }
+
+    footer {
+      background: #9c27b0;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+    }
+
+  header
+    h1= title
+    p 🍿 Seu cantinho para filmes incríveis e diversão sem fim
+
+  main
+    p Bem-vindo ao #{title}! Confira alguns destaques:
+    .movies
+      .movie-card
+        h3 🎬 Aventura Espacial
+        p Uma jornada épica pelas estrelas.
+      .movie-card
+        h3 🍿 Pipoca Mágica
+        p Risadas garantidas e momentos divertidos.
+      .movie-card
+        h3 🎥 Romance Encantador
+        p Amor, emoção e cenas de tirar o fôlego.
+
+  footer
+    p &copy; 2026 #{title}. Todos os direitos reservados.
